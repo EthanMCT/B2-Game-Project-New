@@ -1,4 +1,4 @@
-A game developed June 2025 in accordance withmy college game design project. 
+A game developed June 2025 in accordance with my college game design project. 
 
 This project required modelling, coding, and music design to achive a final game. 
 
